@@ -82,17 +82,16 @@ while True:
 # Question 3: A program asking user's age repeatedly and check if they are allowed to vote or not (18+)
 while True:
     age = input("Enter your age (or type exit to quit): ")
+    if age == "exit":
+        print("Goodbye!")
+        break
     
     try:
-        if age == 'exit':
-            print("Goodbye!")
-            break
-        elif int(age) >= 18:
+        if int(age) >= 18:
             print("You can vote")
-            # raise ValueError
-            else:
-                print("You cannot vote")
-    except ValueError:
+        else:
+            print("You cannot vote")
+    except:
         print("Invalid input. Please enter a number.")
 
 

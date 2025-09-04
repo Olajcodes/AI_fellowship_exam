@@ -9,4 +9,4 @@ It keeps asking user for a number and state whether it is even or odd number. It
 
 ## Question 3
 # This is a code correction
-It is a program asking to identify error and fix it. Checking for voter's eligibility. Any age below 18 cannot vote.
+It is a program asking to identify error and fix it. Checking for voter's eligibility. Any age below 18 cannot vote and and input different from "exit" and integers(numbers) raise an error message showing "Invalid input. Please enter a number.
